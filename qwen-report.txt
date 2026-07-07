@@ -1,0 +1,5 @@
+Reverse engineering report: qwen-report.txt
+Model file: qwen2.5-0.5b-instruct-q4_k_m.gguf
+Generated: 2026-07-07T15:14:45Z
+gguf-inspect not found. Using Python fallback.
+

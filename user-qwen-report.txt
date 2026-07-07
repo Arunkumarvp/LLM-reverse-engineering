@@ -1,0 +1,252 @@
+Reverse engineering report: user-qwen-report.txt
+Model file: qwen2.5-0.5b-instruct-q4_k_m.gguf
+Generated: 2026-07-07T15:18:47Z
+gguf-inspect not found. Using Python fallback.
+
+--- SUMMARY ---
+GGUF version: 3
+Tensor count: 291
+KV field count: 26
+
+--- METADATA FIELDS ---
+general.architecture: 20
+general.type: 12
+general.name: 12
+general.version: 15
+general.finetune: 16
+general.size_label: 18
+qwen2.block_count: 17
+qwen2.context_length: 20
+qwen2.embedding_length: 22
+qwen2.feed_forward_length: 25
+qwen2.attention.head_count: 26
+qwen2.attention.head_count_kv: 29
+qwen2.rope.freq_base: 20
+qwen2.attention.layer_norm_rms_epsilon: 38
+general.file_type: 17
+tokenizer.ggml.model: 20
+tokenizer.ggml.pre: 18
+tokenizer.ggml.tokens: 21
+tokenizer.ggml.token_type: 25
+tokenizer.ggml.merges: 21
+tokenizer.ggml.eos_token_id: 27
+tokenizer.ggml.padding_token_id: 31
+tokenizer.ggml.bos_token_id: 27
+tokenizer.ggml.add_bos_token: 28
+tokenizer.chat_template: 23
+general.quantization_version: 28
+
+--- TENSORS ---
+Total tensors: 291
+1. output.weight: shape=(896, 151936) dtype=8 bytes=144643072 elements=136134656
+2. token_embd.weight: shape=(896, 151936) dtype=6 bytes=93592576 elements=136134656
+3. blk.0.attn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+4. blk.0.ffn_down.weight: shape=(4864, 896) dtype=14 bytes=3575040 elements=4358144
+5. blk.0.ffn_gate.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+6. blk.0.ffn_up.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+7. blk.0.ffn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+8. blk.0.attn_k.bias: shape=(128,) dtype=0 bytes=512 elements=128
+9. blk.0.attn_k.weight: shape=(896, 128) dtype=6 bytes=78848 elements=114688
+10. blk.0.attn_output.weight: shape=(896, 896) dtype=6 bytes=551936 elements=802816
+11. blk.0.attn_q.bias: shape=(896,) dtype=0 bytes=3584 elements=896
+12. blk.0.attn_q.weight: shape=(896, 896) dtype=6 bytes=551936 elements=802816
+13. blk.0.attn_v.bias: shape=(128,) dtype=0 bytes=512 elements=128
+14. blk.0.attn_v.weight: shape=(896, 128) dtype=8 bytes=121856 elements=114688
+15. blk.1.attn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+16. blk.1.ffn_down.weight: shape=(4864, 896) dtype=14 bytes=3575040 elements=4358144
+17. blk.1.ffn_gate.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+18. blk.1.ffn_up.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+19. blk.1.ffn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+20. blk.1.attn_k.bias: shape=(128,) dtype=0 bytes=512 elements=128
+21. blk.1.attn_k.weight: shape=(896, 128) dtype=6 bytes=78848 elements=114688
+22. blk.1.attn_output.weight: shape=(896, 896) dtype=6 bytes=551936 elements=802816
+23. blk.1.attn_q.bias: shape=(896,) dtype=0 bytes=3584 elements=896
+24. blk.1.attn_q.weight: shape=(896, 896) dtype=6 bytes=551936 elements=802816
+25. blk.1.attn_v.bias: shape=(128,) dtype=0 bytes=512 elements=128
+26. blk.1.attn_v.weight: shape=(896, 128) dtype=8 bytes=121856 elements=114688
+27. blk.10.attn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+28. blk.10.ffn_down.weight: shape=(4864, 896) dtype=14 bytes=3575040 elements=4358144
+29. blk.10.ffn_gate.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+30. blk.10.ffn_up.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+31. blk.10.ffn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+32. blk.10.attn_k.bias: shape=(128,) dtype=0 bytes=512 elements=128
+33. blk.10.attn_k.weight: shape=(896, 128) dtype=6 bytes=78848 elements=114688
+34. blk.10.attn_output.weight: shape=(896, 896) dtype=6 bytes=551936 elements=802816
+35. blk.10.attn_q.bias: shape=(896,) dtype=0 bytes=3584 elements=896
+36. blk.10.attn_q.weight: shape=(896, 896) dtype=6 bytes=551936 elements=802816
+37. blk.10.attn_v.bias: shape=(128,) dtype=0 bytes=512 elements=128
+38. blk.10.attn_v.weight: shape=(896, 128) dtype=8 bytes=121856 elements=114688
+39. blk.11.attn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+40. blk.11.ffn_down.weight: shape=(4864, 896) dtype=12 bytes=2451456 elements=4358144
+41. blk.11.ffn_gate.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+42. blk.11.ffn_up.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+43. blk.11.ffn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+44. blk.11.attn_k.bias: shape=(128,) dtype=0 bytes=512 elements=128
+45. blk.11.attn_k.weight: shape=(896, 128) dtype=6 bytes=78848 elements=114688
+46. blk.11.attn_output.weight: shape=(896, 896) dtype=6 bytes=551936 elements=802816
+47. blk.11.attn_q.bias: shape=(896,) dtype=0 bytes=3584 elements=896
+48. blk.11.attn_q.weight: shape=(896, 896) dtype=6 bytes=551936 elements=802816
+49. blk.11.attn_v.bias: shape=(128,) dtype=0 bytes=512 elements=128
+50. blk.11.attn_v.weight: shape=(896, 128) dtype=6 bytes=78848 elements=114688
+51. blk.12.attn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+52. blk.12.ffn_down.weight: shape=(4864, 896) dtype=12 bytes=2451456 elements=4358144
+53. blk.12.ffn_gate.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+54. blk.12.ffn_up.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+55. blk.12.ffn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+56. blk.12.attn_k.bias: shape=(128,) dtype=0 bytes=512 elements=128
+57. blk.12.attn_k.weight: shape=(896, 128) dtype=6 bytes=78848 elements=114688
+58. blk.12.attn_output.weight: shape=(896, 896) dtype=6 bytes=551936 elements=802816
+59. blk.12.attn_q.bias: shape=(896,) dtype=0 bytes=3584 elements=896
+60. blk.12.attn_q.weight: shape=(896, 896) dtype=6 bytes=551936 elements=802816
+61. blk.12.attn_v.bias: shape=(128,) dtype=0 bytes=512 elements=128
+62. blk.12.attn_v.weight: shape=(896, 128) dtype=6 bytes=78848 elements=114688
+63. blk.13.attn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+64. blk.13.ffn_down.weight: shape=(4864, 896) dtype=14 bytes=3575040 elements=4358144
+65. blk.13.ffn_gate.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+66. blk.13.ffn_up.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+67. blk.13.ffn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+68. blk.13.attn_k.bias: shape=(128,) dtype=0 bytes=512 elements=128
+69. blk.13.attn_k.weight: shape=(896, 128) dtype=6 bytes=78848 elements=114688
+70. blk.13.attn_output.weight: shape=(896, 896) dtype=6 bytes=551936 elements=802816
+71. blk.13.attn_q.bias: shape=(896,) dtype=0 bytes=3584 elements=896
+72. blk.13.attn_q.weight: shape=(896, 896) dtype=6 bytes=551936 elements=802816
+73. blk.13.attn_v.bias: shape=(128,) dtype=0 bytes=512 elements=128
+74. blk.13.attn_v.weight: shape=(896, 128) dtype=8 bytes=121856 elements=114688
+75. blk.14.attn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+76. blk.14.ffn_down.weight: shape=(4864, 896) dtype=12 bytes=2451456 elements=4358144
+77. blk.14.ffn_gate.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+78. blk.14.ffn_up.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+79. blk.14.ffn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+80. blk.14.attn_k.bias: shape=(128,) dtype=0 bytes=512 elements=128
+81. blk.14.attn_k.weight: shape=(896, 128) dtype=6 bytes=78848 elements=114688
+82. blk.14.attn_output.weight: shape=(896, 896) dtype=6 bytes=551936 elements=802816
+83. blk.14.attn_q.bias: shape=(896,) dtype=0 bytes=3584 elements=896
+84. blk.14.attn_q.weight: shape=(896, 896) dtype=6 bytes=551936 elements=802816
+85. blk.14.attn_v.bias: shape=(128,) dtype=0 bytes=512 elements=128
+86. blk.14.attn_v.weight: shape=(896, 128) dtype=6 bytes=78848 elements=114688
+87. blk.15.attn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+88. blk.15.ffn_down.weight: shape=(4864, 896) dtype=12 bytes=2451456 elements=4358144
+89. blk.15.ffn_gate.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+90. blk.15.ffn_up.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+91. blk.15.ffn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+92. blk.15.attn_k.bias: shape=(128,) dtype=0 bytes=512 elements=128
+93. blk.15.attn_k.weight: shape=(896, 128) dtype=6 bytes=78848 elements=114688
+94. blk.15.attn_output.weight: shape=(896, 896) dtype=6 bytes=551936 elements=802816
+95. blk.15.attn_q.bias: shape=(896,) dtype=0 bytes=3584 elements=896
+96. blk.15.attn_q.weight: shape=(896, 896) dtype=6 bytes=551936 elements=802816
+97. blk.15.attn_v.bias: shape=(128,) dtype=0 bytes=512 elements=128
+98. blk.15.attn_v.weight: shape=(896, 128) dtype=6 bytes=78848 elements=114688
+99. blk.16.attn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+100. blk.16.ffn_down.weight: shape=(4864, 896) dtype=14 bytes=3575040 elements=4358144
+101. blk.16.ffn_gate.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+102. blk.16.ffn_up.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+103. blk.16.ffn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+104. blk.16.attn_k.bias: shape=(128,) dtype=0 bytes=512 elements=128
+105. blk.16.attn_k.weight: shape=(896, 128) dtype=6 bytes=78848 elements=114688
+106. blk.16.attn_output.weight: shape=(896, 896) dtype=6 bytes=551936 elements=802816
+107. blk.16.attn_q.bias: shape=(896,) dtype=0 bytes=3584 elements=896
+108. blk.16.attn_q.weight: shape=(896, 896) dtype=6 bytes=551936 elements=802816
+109. blk.16.attn_v.bias: shape=(128,) dtype=0 bytes=512 elements=128
+110. blk.16.attn_v.weight: shape=(896, 128) dtype=8 bytes=121856 elements=114688
+111. blk.17.attn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+112. blk.17.ffn_down.weight: shape=(4864, 896) dtype=12 bytes=2451456 elements=4358144
+113. blk.17.ffn_gate.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+114. blk.17.ffn_up.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+115. blk.17.ffn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+116. blk.17.attn_k.bias: shape=(128,) dtype=0 bytes=512 elements=128
+117. blk.17.attn_k.weight: shape=(896, 128) dtype=6 bytes=78848 elements=114688
+118. blk.17.attn_output.weight: shape=(896, 896) dtype=6 bytes=551936 elements=802816
+119. blk.17.attn_q.bias: shape=(896,) dtype=0 bytes=3584 elements=896
+120. blk.17.attn_q.weight: shape=(896, 896) dtype=6 bytes=551936 elements=802816
+121. blk.17.attn_v.bias: shape=(128,) dtype=0 bytes=512 elements=128
+122. blk.17.attn_v.weight: shape=(896, 128) dtype=6 bytes=78848 elements=114688
+123. blk.18.attn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+124. blk.18.ffn_down.weight: shape=(4864, 896) dtype=12 bytes=2451456 elements=4358144
+125. blk.18.ffn_gate.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+126. blk.18.ffn_up.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+127. blk.18.ffn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+128. blk.18.attn_k.bias: shape=(128,) dtype=0 bytes=512 elements=128
+129. blk.18.attn_k.weight: shape=(896, 128) dtype=6 bytes=78848 elements=114688
+130. blk.18.attn_output.weight: shape=(896, 896) dtype=6 bytes=551936 elements=802816
+131. blk.18.attn_q.bias: shape=(896,) dtype=0 bytes=3584 elements=896
+132. blk.18.attn_q.weight: shape=(896, 896) dtype=6 bytes=551936 elements=802816
+133. blk.18.attn_v.bias: shape=(128,) dtype=0 bytes=512 elements=128
+134. blk.18.attn_v.weight: shape=(896, 128) dtype=6 bytes=78848 elements=114688
+135. blk.19.attn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+136. blk.19.ffn_down.weight: shape=(4864, 896) dtype=14 bytes=3575040 elements=4358144
+137. blk.19.ffn_gate.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+138. blk.19.ffn_up.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+139. blk.19.ffn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+140. blk.19.attn_k.bias: shape=(128,) dtype=0 bytes=512 elements=128
+141. blk.19.attn_k.weight: shape=(896, 128) dtype=6 bytes=78848 elements=114688
+142. blk.19.attn_output.weight: shape=(896, 896) dtype=6 bytes=551936 elements=802816
+143. blk.19.attn_q.bias: shape=(896,) dtype=0 bytes=3584 elements=896
+144. blk.19.attn_q.weight: shape=(896, 896) dtype=6 bytes=551936 elements=802816
+145. blk.19.attn_v.bias: shape=(128,) dtype=0 bytes=512 elements=128
+146. blk.19.attn_v.weight: shape=(896, 128) dtype=8 bytes=121856 elements=114688
+147. blk.2.attn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+148. blk.2.ffn_down.weight: shape=(4864, 896) dtype=12 bytes=2451456 elements=4358144
+149. blk.2.ffn_gate.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+150. blk.2.ffn_up.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+151. blk.2.ffn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+152. blk.2.attn_k.bias: shape=(128,) dtype=0 bytes=512 elements=128
+153. blk.2.attn_k.weight: shape=(896, 128) dtype=6 bytes=78848 elements=114688
+154. blk.2.attn_output.weight: shape=(896, 896) dtype=6 bytes=551936 elements=802816
+155. blk.2.attn_q.bias: shape=(896,) dtype=0 bytes=3584 elements=896
+156. blk.2.attn_q.weight: shape=(896, 896) dtype=6 bytes=551936 elements=802816
+157. blk.2.attn_v.bias: shape=(128,) dtype=0 bytes=512 elements=128
+158. blk.2.attn_v.weight: shape=(896, 128) dtype=6 bytes=78848 elements=114688
+159. blk.20.attn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+160. blk.20.ffn_down.weight: shape=(4864, 896) dtype=12 bytes=2451456 elements=4358144
+161. blk.20.ffn_gate.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+162. blk.20.ffn_up.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+163. blk.20.ffn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+164. blk.20.attn_k.bias: shape=(128,) dtype=0 bytes=512 elements=128
+165. blk.20.attn_k.weight: shape=(896, 128) dtype=6 bytes=78848 elements=114688
+166. blk.20.attn_output.weight: shape=(896, 896) dtype=6 bytes=551936 elements=802816
+167. blk.20.attn_q.bias: shape=(896,) dtype=0 bytes=3584 elements=896
+168. blk.20.attn_q.weight: shape=(896, 896) dtype=6 bytes=551936 elements=802816
+169. blk.20.attn_v.bias: shape=(128,) dtype=0 bytes=512 elements=128
+170. blk.20.attn_v.weight: shape=(896, 128) dtype=6 bytes=78848 elements=114688
+171. blk.21.attn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+172. blk.21.ffn_down.weight: shape=(4864, 896) dtype=14 bytes=3575040 elements=4358144
+173. blk.21.ffn_gate.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+174. blk.21.ffn_up.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+175. blk.21.ffn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+176. blk.21.attn_k.bias: shape=(128,) dtype=0 bytes=512 elements=128
+177. blk.21.attn_k.weight: shape=(896, 128) dtype=6 bytes=78848 elements=114688
+178. blk.21.attn_output.weight: shape=(896, 896) dtype=6 bytes=551936 elements=802816
+179. blk.21.attn_q.bias: shape=(896,) dtype=0 bytes=3584 elements=896
+180. blk.21.attn_q.weight: shape=(896, 896) dtype=6 bytes=551936 elements=802816
+181. blk.21.attn_v.bias: shape=(128,) dtype=0 bytes=512 elements=128
+182. blk.21.attn_v.weight: shape=(896, 128) dtype=8 bytes=121856 elements=114688
+183. blk.22.attn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+184. blk.22.ffn_down.weight: shape=(4864, 896) dtype=12 bytes=2451456 elements=4358144
+185. blk.22.ffn_gate.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+186. blk.22.ffn_up.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+187. blk.22.ffn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+188. blk.22.attn_k.bias: shape=(128,) dtype=0 bytes=512 elements=128
+189. blk.22.attn_k.weight: shape=(896, 128) dtype=6 bytes=78848 elements=114688
+190. blk.22.attn_output.weight: shape=(896, 896) dtype=6 bytes=551936 elements=802816
+191. blk.22.attn_q.bias: shape=(896,) dtype=0 bytes=3584 elements=896
+192. blk.22.attn_q.weight: shape=(896, 896) dtype=6 bytes=551936 elements=802816
+193. blk.22.attn_v.bias: shape=(128,) dtype=0 bytes=512 elements=128
+194. blk.22.attn_v.weight: shape=(896, 128) dtype=6 bytes=78848 elements=114688
+195. blk.23.attn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+196. blk.23.ffn_down.weight: shape=(4864, 896) dtype=12 bytes=2451456 elements=4358144
+197. blk.23.ffn_gate.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+198. blk.23.ffn_up.weight: shape=(896, 4864) dtype=6 bytes=2996224 elements=4358144
+199. blk.23.ffn_norm.weight: shape=(896,) dtype=0 bytes=3584 elements=896
+200. blk.23.attn_k.bias: shape=(128,) dtype=0 bytes=512 elements=128
+
+--- TENSOR SAMPLE ---
+output.weight: shape=(896, 151936) dtype=8 data_offset=5947744
+token_embd.weight: shape=(896, 151936) dtype=6 data_offset=150590816
+blk.0.attn_norm.weight: shape=(896,) dtype=0 data_offset=244183392
+blk.0.ffn_down.weight: shape=(4864, 896) dtype=14 data_offset=244186976
+blk.0.ffn_gate.weight: shape=(896, 4864) dtype=6 data_offset=247762016
+blk.0.ffn_up.weight: shape=(896, 4864) dtype=6 data_offset=250758240
+blk.0.ffn_norm.weight: shape=(896,) dtype=0 data_offset=253754464
+blk.0.attn_k.bias: shape=(128,) dtype=0 data_offset=253758048
+blk.0.attn_k.weight: shape=(896, 128) dtype=6 data_offset=253758560
+blk.0.attn_output.weight: shape=(896, 896) dtype=6 data_offset=253837408
